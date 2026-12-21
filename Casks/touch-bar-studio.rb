@@ -1,6 +1,6 @@
 cask "touch-bar-studio" do
-  version "0.18.0"
-  sha256 "23e6b005d73186366276a54e8f09b0d6542275db30cd3c11af3546b6a47c4d34"
+  version "0.19.0"
+  sha256 "f12193ae4f9de44d5e1c8eb3b085c4c7329ce61f4b40b6b7ae5a2413b95fec92"
 
   url "https://github.com/Caylum-Hudson/touch-bar-studio/releases/download/v#{version}/Touch-Bar-Studio.dmg"
   name "Touch Bar Studio"
