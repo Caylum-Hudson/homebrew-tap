@@ -4,7 +4,7 @@ cask "brim" do
 
   url "https://github.com/Caylum-Hudson/brim/releases/download/v#{version}/Brim.dmg"
   name "Brim"
-  desc "Free, open-source Dynamic Island & Notch shelf + 53-widget shortcut bar for Mac"
+  desc "Free, open-source custom Touch Bar & Notch bar with 58 native widgets for Mac"
   homepage "https://caylum-hudson.github.io/brim/"
 
   depends_on macos: ">= :ventura"
