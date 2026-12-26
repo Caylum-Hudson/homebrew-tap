@@ -1,13 +1,18 @@
 cask "brim" do
-  version "0.22.0"
-  sha256 "a63a4572ee8623e938d88d65f9ccbbdb73c442c982808450aaf823e275547d54"
+  version "0.24.0"
+  sha256 "23de368173762120880238c14c95e86d12d3494c705a0b7b3c143b2ea7377af8"
 
   url "https://github.com/Caylum-Hudson/brim/releases/download/v#{version}/Brim.dmg"
   name "Brim"
-  desc "Free, open-source custom Touch Bar & Notch bar with 58 native widgets for Mac"
+  desc "Turns the notch into a customizable bar with 59 widgets"
   homepage "https://caylum-hudson.github.io/brim/"
 
   depends_on macos: ">= :ventura"
 
   app "Brim.app"
+
+  caveats <<~EOS
+    Brim isn't notarized by Apple yet. If macOS blocks it the first time,
+    open System Settings > Privacy & Security and choose Open Anyway.
+  EOS
 end
