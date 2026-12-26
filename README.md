@@ -1,21 +1,23 @@
-# Caylum-Hudson Homebrew Tap
+# Homebrew Tap for Brim
 
-Official Homebrew tap for [Touch Bar Studio](https://github.com/Caylum-Hudson/touch-bar-studio) (macOS 13+, Intel & Apple silicon).
+Install [Brim](https://caylum-hudson.github.io/brim/), a free notch bar for your Mac. It needs macOS 13 or later and works on Apple silicon and Intel.
 
-## Install Touch Bar Studio
+## Install
 
 ```sh
-brew install --cask caylum-hudson/tap/touch-bar-studio
+brew tap caylum-hudson/tap && brew install --cask brim
 ```
 
-## Upgrade
+Brim isn't notarized by Apple yet. If macOS blocks it the first time, open **System Settings → Privacy & Security** and click **Open Anyway**.
+
+## Update
 
 ```sh
-brew upgrade --cask touch-bar-studio
+brew upgrade --cask brim
 ```
 
 ## Uninstall
 
 ```sh
-brew uninstall --cask touch-bar-studio
+brew uninstall --cask brim
 ```
