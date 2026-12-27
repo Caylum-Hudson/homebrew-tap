@@ -1,6 +1,6 @@
 cask "brim" do
-  version "0.25.0"
-  sha256 "2435641d5a057f0cbc3d7902e1fca077559cf3ffe13a227bc23265f2cf9ea0a8"
+  version "0.25.1"
+  sha256 "fc5d825d499d0b8944ea9b08ff7c528cfebffcf08bf04b4c0593421c741d699a"
 
   url "https://github.com/Caylum-Hudson/brim/releases/download/v#{version}/Brim.dmg"
   name "Brim"
