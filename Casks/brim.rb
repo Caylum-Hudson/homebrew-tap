@@ -4,7 +4,7 @@ cask "brim" do
 
   url "https://github.com/Caylum-Hudson/brim/releases/download/v#{version}/Brim.dmg"
   name "Brim"
-  desc "Turns the notch into a customizable bar with 59 widgets"
+  desc "Turns the notch into a customizable bar with 57 widgets"
   homepage "https://caylum-hudson.github.io/brim/"
 
   depends_on macos: ">= :ventura"
